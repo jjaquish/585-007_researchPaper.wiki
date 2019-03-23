@@ -2,7 +2,7 @@
 
 ## Literature review
 ### Selected papers:
-#### Jack:
+Jack:
 * US Power Grid Network Analysis by Madeleine Bairey & Shante Stowell
-#### Mitchell:
-#### Travis:
+Mitchell:
+Travis:
