@@ -8,3 +8,5 @@ Jack:
 Mitchell:
 
 Travis:
+* Limits of Predictability of Cascading Overload Failures in Spatially Embedded Networks with Distributed Flows by A. Moussawi, N. Derzsy, X. Lin, B. K. Szymanski & G. Korniss
+* 
