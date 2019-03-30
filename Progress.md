@@ -4,6 +4,9 @@
 ### Selected papers:
 Jack:
 * US Power Grid Network Analysis by Madeleine Bairey & Shante Stowell
+* Modeling cascading failures in the North American power grid by R. Kinney, P. Crucitti, R.Albert, and V.Latora
+* Topological Analysis of the Power Grid and Mitigation Strategies Against Cascading Failures by S. Pahwa, A. Hodges, C. Scoglio, and S. Wood.
+* An initial model for complex dynamics in electric power system blackouts by I. Dobson, B.A. Carreras, V.E. Lynch, and D.E. Newman.
 
 Mitchell:
 
