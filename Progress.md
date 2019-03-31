@@ -20,4 +20,4 @@ Travis:
 * Cascading Failures in Spatially-Embedded Random Networks by Andrea Asztalos, Sameet Sreenivasan, Boleslaw K. Szymanski, Gyorgy Korniss
 * Complex systems analysis of series of blackouts: Cascading failure, critical points, and self-organization by Ian Dobson, Benjamin A. Carreras, Vickie E. Lynch, and David E. Newman
 
-##Model
+## Model
