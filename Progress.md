@@ -35,4 +35,4 @@ Travis:
 
 ### Math and Calculating Failure
 * Standard AC Power Flow models will be used.
-* The metric to determine losses or damage to the network will be load shed (reactive power loss
+* The metric to determine losses or damage to the network will be load shed (reactive power loss) per node.
