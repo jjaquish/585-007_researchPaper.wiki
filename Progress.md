@@ -21,3 +21,18 @@ Travis:
 * Complex systems analysis of series of blackouts: Cascading failure, critical points, and self-organization by Ian Dobson, Benjamin A. Carreras, Vickie E. Lynch, and David E. Newman
 
 ## Model
+### Basic Assumptions:
+* A node or edge is either active or inactive.
+* A downed node or edge cannot be re-activated.
+* Node failure causes all adjacent edges to fail, but the inverse is not true.
+* A node or edge fails when it exceeds any of its maximum or minimum values.
+
+### Graph Representation:
+* Nodes are either generators, transmission substations, or transmission distributors.
+* Each Node has a voltage minimum and maximum, power generation and consumption values, voltage angle and voltage, power demand, shunt demand.
+* Edges are transmission lines
+* Each Edge also has voltage minimums and maximums, resistance and reactance, phase shift angle, minimum and maximum angle differences, and line charging susceptance.
+
+### Math and Calculating Failure
+* Standard AC Power Flow models will be used.
+* The metric to determine losses or damage to the network will be load shed (reactive power loss
