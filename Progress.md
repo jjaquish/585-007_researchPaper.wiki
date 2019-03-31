@@ -9,6 +9,10 @@ Jack:
 * An initial model for complex dynamics in electric power system blackouts by I. Dobson, B.A. Carreras, V.E. Lynch, and D.E. Newman.
 
 Mitchell:
+* Power Flow Analysis Using Graph based Combination of Iterative Methods and Vertex Contraction Approach by Chen Yuan, Guangyi Liu, Renchang Dai, Zhiwei Wang
+* A Graph-Based Power Flow Method for Balanced Distribution Systems by Tao Shen, Yanjun Li, Ji Xiang
+* The Power Grid as a Complex Network: a Survey by Giuliano Andrea Pagani and Marco Aiello
+* Graph theory-based radial load flow analysis to solve the dynamic network reconfiguration problem be Muhammad M. Aman, Ghauth B. Jasmon, Abdul Halim Abu Bakar, Hazlie Mokhlis, and Kanendra Naidu.
 
 Travis:
 * Limits of Predictability of Cascading Overload Failures in Spatially Embedded Networks with Distributed Flows by A. Moussawi, N. Derzsy, X. Lin, B. K. Szymanski & G. Korniss
