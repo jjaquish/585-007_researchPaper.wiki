@@ -13,6 +13,8 @@ Mitchell:
 * A Graph-Based Power Flow Method for Balanced Distribution Systems by Tao Shen, Yanjun Li, Ji Xiang
 * The Power Grid as a Complex Network: a Survey by Giuliano Andrea Pagani and Marco Aiello
 * Graph theory-based radial load flow analysis to solve the dynamic network reconfiguration problem be Muhammad M. Aman, Ghauth B. Jasmon, Abdul Halim Abu Bakar, Hazlie Mokhlis, and Kanendra Naidu.
+* Distributed Load Flow Analysis using Graph Theory by D.P. Sharma, A. Chaturvedi, G. Purohit, R Shivarudraswany.
+* Review of Load-Flow Calculation Methods by Brian Stott.
 
 Travis:
 * Limits of Predictability of Cascading Overload Failures in Spatially Embedded Networks with Distributed Flows by A. Moussawi, N. Derzsy, X. Lin, B. K. Szymanski & G. Korniss
